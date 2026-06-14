@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: ai-animation-generator
+    env: docker
+    region: singapore  # 新加坡节点（亚洲用户访问快）
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: PORT
+        value: 5001
+      - key: PYTHONUNBUFFERED
+        value: "1"

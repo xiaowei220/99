@@ -1,0 +1,22 @@
+{
+  "api_provider": "agnes",
+  "api_key": "sk-o22OBBDuahyBMeNWg5aCDprtgM6HA6I36DFfoDaLCumCF17G",
+  "api_base_url": "https://apihub.agnes-ai.com/v1",
+  "model": "agnes-2.0-flash",
+  "provider_models": {
+    "deepseek": "deepseek-chat",
+    "zhipu": "glm-4-flash",
+    "siliconflow": "Qwen/Qwen2.5-32B-Instruct",
+    "gemini": "gemini-2.5-flash",
+    "agnes": "agnes-2.0-flash"
+  },
+  "provider_keys": {
+    "deepseek": "sk-811f1161aee74cce800b158e90dfab17",
+    "zhipu": "67d86f985dce47acb06d93b34395d666.qagA6exw78pP9K3S",
+    "siliconflow": "sk-sf-test-key",
+    "gemini": "AQ.Ab8RN6LiIgSUiZ1xxGYF4m4IdnH3I72mgFUvdV1TqY14s0rM_A",
+    "agnes": "sk-o22OBBDuahyBMeNWg5aCDprtgM6HA6I36DFfoDaLCumCF17G"
+  },
+  "output_dir": "C:/360安全浏览器下载",
+  "language": "zh"
+}
